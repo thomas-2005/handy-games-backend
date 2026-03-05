@@ -59,7 +59,7 @@ export default function Navbar() {
 
               {/* ติดต่อเรา */}
               <NavigationMenuItem>
-                <Link href="/contact" legacyBehavior passHref>
+                <Link href="/contract" legacyBehavior passHref>
                   <NavigationMenuLink className={navigationMenuTriggerStyle()}>
                     ติดต่อเรา
                   </NavigationMenuLink>
